@@ -1,0 +1,7 @@
+product_name,category,unit,current_stock,minimum_required,shortage_quantity,warehouse_location
+"Shuttle (Wooden)",Accessories,Piece,430,500,70,"Warehouse D"
+"Twill Fabric 200 GSM",Fabric,Meter,760,800,40,"Warehouse B"
+"Vat Dye Black",Dye,KG,50,80,30,"Warehouse C"
+"Weaving Needle Set",Accessories,Set,175,200,25,"Warehouse D"
+"Viscose Yarn 40/1",Yarn,KG,290,300,10,"Warehouse A"
+"Reactive Dye Red",Dye,KG,95,100,5,"Warehouse C"

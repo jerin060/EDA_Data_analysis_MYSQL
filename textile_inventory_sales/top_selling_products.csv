@@ -1,0 +1,13 @@
+product_name,category,unit,total_orders,total_units_sold,total_revenue,avg_order_value
+"Grey Fabric 120 GSM",Fabric,Meter,37,24720,2348400.00,63470.27
+"Twill Fabric 200 GSM",Fabric,Meter,33,15440,2084400.00,63163.64
+"Cotton Yarn 20/1",Yarn,KG,37,11340,2041200.00,55167.57
+"Polyester Yarn 30/1",Yarn,KG,28,7100,1100500.00,39303.57
+"Viscose Yarn 40/1",Yarn,KG,16,1855,389550.00,24346.88
+"Reactive Dye Red",Dye,KG,16,827,264640.00,16540.00
+"Reactive Dye Blue",Dye,KG,10,550,170500.00,17050.00
+"Warp Sizing Chemical",Chemical,KG,6,380,104500.00,17416.67
+"Vat Dye Black",Dye,KG,5,225,94500.00,18900.00
+"Bobbin (Plastic)",Accessories,Piece,4,2900,24650.00,6162.50
+"Weaving Needle Set",Accessories,Set,2,160,19200.00,9600.00
+"Shuttle (Wooden)",Accessories,Piece,3,400,18000.00,6000.00

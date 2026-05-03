@@ -1,0 +1,13 @@
+product_name,category,unit,total_revenue,total_sold,total_orders,revenue_rank,current_stock,reorder_level,stock_health,inventory_value
+"Grey Fabric 120 GSM",Fabric,Meter,2348400.00,24720,37,1,3200,1000,HEALTHY,304000.00
+"Twill Fabric 200 GSM",Fabric,Meter,2084400.00,15440,33,2,760,800,"LOW STOCK",102600.00
+"Cotton Yarn 20/1",Yarn,KG,2041200.00,11340,37,3,1200,500,HEALTHY,216000.00
+"Polyester Yarn 30/1",Yarn,KG,1100500.00,7100,28,4,850,400,HEALTHY,131750.00
+"Viscose Yarn 40/1",Yarn,KG,389550.00,1855,16,5,290,300,"LOW STOCK",60900.00
+"Reactive Dye Red",Dye,KG,264640.00,827,16,6,95,100,"LOW STOCK",30400.00
+"Reactive Dye Blue",Dye,KG,170500.00,550,10,7,180,100,HEALTHY,55800.00
+"Warp Sizing Chemical",Chemical,KG,104500.00,380,6,8,200,150,WATCH,55000.00
+"Vat Dye Black",Dye,KG,94500.00,225,5,9,50,80,"LOW STOCK",21000.00
+"Bobbin (Plastic)",Accessories,Piece,24650.00,2900,4,10,4500,2000,HEALTHY,38250.00
+"Weaving Needle Set",Accessories,Set,19200.00,160,2,11,175,200,"LOW STOCK",21000.00
+"Shuttle (Wooden)",Accessories,Piece,18000.00,400,3,12,430,500,"LOW STOCK",19350.00

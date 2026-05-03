@@ -1,0 +1,6 @@
+season,total_transactions,total_units_sold,total_revenue,avg_sale_value
+"Winter Peak",49,20880,2832150.00,57798.98
+"Eid ul-Fitr Peak",42,17105,2212200.00,52671.43
+"Normal Season",66,16575,2136700.00,32374.24
+"Eid ul-Adha Peak",20,8405,1125750.00,56287.50
+"Summer Slowdon",20,2932,353240.00,17662.00

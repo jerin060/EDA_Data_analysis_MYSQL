@@ -1,0 +1,6 @@
+buyer_name,total_orders,total_units_bought,total_spent,avg_order_value,first_purchase,last_purchase
+"Neon Textiles",40,16592,1972340.00,49308.50,2024-01-08,2024-12-30
+"Delta Fabrics",39,14340,1830550.00,46937.18,2024-01-10,2024-12-28
+"Rahim Garments",40,13070,1730200.00,43255.00,2024-01-03,2024-12-27
+"Bengal Weavers",38,12510,1727725.00,45466.45,2024-01-15,2024-12-29
+"Star Fashion Ltd",40,9385,1399225.00,34980.63,2024-01-05,2024-12-31
